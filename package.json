@@ -7,9 +7,21 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "start": "node graph.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "express": "^5.2.1",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dynamicgaming740-hash/FSD-3rd-sem.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/dynamicgaming740-hash/FSD-3rd-sem/issues"
+  },
+  "homepage": "https://github.com/dynamicgaming740-hash/FSD-3rd-sem#readme"
 }
